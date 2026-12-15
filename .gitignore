@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+data/audio/
+data/downloads/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.tar.gz
+*.zip
+.env
